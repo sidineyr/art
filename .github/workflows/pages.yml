@@ -27,10 +27,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+          name: art-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Aguardar o registro do pacote
+        run: sleep 12
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
         with:
+          artifact_name: art-pages-${{ github.run_id }}-${{ github.run_attempt }}
           timeout: 1200000
       - name: Conferir os arquivos entregues pelo site público
         run: node scripts/check-published.mjs '${{ steps.deployment.outputs.page_url }}'

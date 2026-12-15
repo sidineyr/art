@@ -1,5 +1,7 @@
 # ART — Percursos de aprendizagem em Artes
 
+**Produto educacional online.** Para ir além de identificar uma obra, escolha um ateliê, observe um detalhe e experimente recriá-lo com outra técnica. Registre o que mudou. Não há licença geral na raiz do projeto. Confira os direitos de cada obra na fonte indicada.
+
 **Um ateliê aberto para observar, escutar, experimentar e criar.**
 
 Sou **Sidiney Rodrigues, professor e programador**, e desenvolvo o ART para aproximar a educação em Artes das possibilidades da web. Reúno neste projeto percursos de aprendizagem que convidam cada pessoa a conhecer referências artísticas, fazer escolhas, experimentar linguagens e registrar suas descobertas.
